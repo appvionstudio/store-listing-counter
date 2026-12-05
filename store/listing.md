@@ -49,10 +49,3 @@ Made by AppVion Studio, a mobile app studio building native Android and Kotlin M
 ## Distribution tab
 
 Free, public, all regions.
-
-## Account tab (one time, owner)
-
-- Developer registration fee: one-time US$5, paid by the owner with their own card.
-- Publisher display name: AppVion Studio. Contact email: ayyaz@appvionstudio.com (needs email verification).
-- Trader declaration (EU): AppVion Studio is a business, so "trader"; the address and phone shown are the ones already public on the website.
-- Optional, worth doing: verify the publisher website appvionstudio.com (uses the Search Console property the owner already has). Then the listing shows the site as the verified publisher website.
