@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Store Listing Counter: Play & App Store text limits",
+  "short_name": "Listing Counter",
+  "version": "1.0.0",
+  "description": "Count app name, description, subtitle and keyword characters against Google Play and App Store limits while you write.",
+  "homepage_url": "https://appvionstudio.com/",
+  "action": {
+    "default_title": "Store Listing Counter",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

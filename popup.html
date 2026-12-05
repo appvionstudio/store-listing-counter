@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Store Listing Counter</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Store Listing Counter</h1>
+    <div class="tabs" role="tablist" aria-label="Store">
+      <button type="button" role="tab" id="tab-play" data-store="play" aria-selected="true">Google Play</button>
+      <button type="button" role="tab" id="tab-apple" data-store="apple" aria-selected="false">App Store</button>
+    </div>
+  </header>
+
+  <main id="fields" aria-live="polite"></main>
+
+  <div class="actions">
+    <button type="button" id="clear" class="ghost">Clear this store</button>
+    <span class="saved" id="saved">Drafts stay on this computer</span>
+  </div>
+
+  <footer class="foot">
+    <a id="studio-link" href="https://appvionstudio.com/?utm_source=chrome-extension&amp;utm_medium=referral&amp;utm_campaign=store-listing-counter" target="_blank" rel="noopener">Made by AppVion Studio</a>
+    <span>· Android &amp; Kotlin Multiplatform apps</span>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>

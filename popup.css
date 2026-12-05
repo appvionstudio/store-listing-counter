@@ -1,0 +1,220 @@
+:root {
+  --bg: #ffffff;
+  --card: #f6f8fa;
+  --ink: #16202a;
+  --muted: #5b6b7a;
+  --rule: #dde4ea;
+  --accent: #1565c0;
+  --ok: #116149;
+  --warn: #9a5b00;
+  --bad: #b42318;
+  --bar: #dde4ea;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0e141a;
+    --card: #161f27;
+    --ink: #e6eef5;
+    --muted: #9fb0be;
+    --rule: #26333d;
+    --accent: #5b9bd9;
+    --ok: #3fb3a0;
+    --warn: #e0a54a;
+    --bad: #f07167;
+    --bar: #26333d;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 13px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  width: 400px;
+  max-height: 590px;
+  overflow-y: auto;
+}
+
+.top {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--bg);
+  padding: 12px 14px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+h1 {
+  margin: 0 0 10px;
+  font-size: 15px;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+}
+
+.tabs { display: flex; gap: 4px; }
+
+.tabs button {
+  flex: 1;
+  padding: 7px 8px 8px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  color: var(--muted);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tabs button[aria-selected="true"] {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+.tabs button:focus-visible,
+button:focus-visible,
+textarea:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+main { padding: 6px 14px 4px; }
+
+.field {
+  padding: 10px 0 12px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.field:last-child { border-bottom: 0; }
+
+.head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 5px;
+}
+
+.head label { font-weight: 600; }
+
+.count {
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.count.near { color: var(--warn); font-weight: 600; }
+.count.over { color: var(--bad); font-weight: 700; }
+
+.bar {
+  height: 3px;
+  border-radius: 2px;
+  background: var(--bar);
+  overflow: hidden;
+  margin-bottom: 6px;
+}
+
+.bar span {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: var(--ok);
+  transition: width 0.12s ease;
+}
+
+.bar span.near { background: var(--warn); }
+.bar span.over { background: var(--bad); }
+
+textarea {
+  display: block;
+  width: 100%;
+  resize: vertical;
+  min-height: 34px;
+  padding: 7px 9px;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  background: var(--card);
+  color: var(--ink);
+  font: inherit;
+}
+
+textarea.tall { min-height: 96px; }
+
+.row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+.hint { color: var(--muted); font-size: 12px; }
+
+.notes { margin: 6px 0 0; padding: 0; list-style: none; }
+
+.notes li {
+  margin-top: 3px;
+  padding-left: 14px;
+  position: relative;
+  font-size: 12px;
+  color: var(--warn);
+}
+
+.notes li::before {
+  content: "!";
+  position: absolute;
+  left: 3px;
+  font-weight: 700;
+}
+
+.notes li.tip { color: var(--muted); }
+.notes li.tip::before { content: "i"; }
+
+button.small,
+button.ghost {
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--ink);
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+button.small:hover,
+button.ghost:hover { border-color: var(--accent); color: var(--accent); }
+
+button.ghost.armed { border-color: var(--bad); color: var(--bad); }
+
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 14px 10px;
+}
+
+.saved { color: var(--muted); font-size: 12px; }
+
+.foot {
+  padding: 9px 14px 12px;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.foot a {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.foot a:hover { text-decoration: underline; }
